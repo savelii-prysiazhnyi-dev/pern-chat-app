@@ -1,0 +1,17 @@
+{
+  "name": "pern-chat-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time PERN chat application with PostgreSQL, Prisma 7, Express 5, React 19, TypeScript, and Socket.IO",
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "build": "pnpm --filter backend build && pnpm --filter frontend build",
+    "lint": "pnpm --filter backend lint && pnpm --filter frontend lint",
+    "format": "prettier --write \"backend/src/**/*.ts\" \"backend/prisma.config.ts\" \"frontend/src/**/*.{ts,tsx,css}\"",
+    "format:check": "prettier --check \"backend/src/**/*.ts\" \"backend/prisma.config.ts\" \"frontend/src/**/*.{ts,tsx,css}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
