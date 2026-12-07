@@ -12,6 +12,14 @@ A full-stack real-time messaging application built with **PostgreSQL**, **Prisma
 
 ## Environment Variables
 
+Copy the example templates and fill in your values before starting the app:
+
+```bash
+cp backend/.env.example backend/.env
+# Optional (only needed when deploying frontend separately from backend):
+cp frontend/.env.example frontend/.env
+```
+
 ### Backend (`backend/.env`)
 
 ```env
@@ -22,12 +30,18 @@ JWT_SECRET="replace-with-a-long-random-secret"
 CLIENT_URL="http://localhost:5173"
 ```
 
+- `DATABASE_URL`: PostgreSQL connection string (matches `docker-compose.yml` by default).
+- `JWT_SECRET`: Generate a strong random secret (e.g., `openssl rand -base64 32`).
+- `CLIENT_URL`: Comma-separated allowed frontend origin(s) for CORS and Socket.IO.
+
 ### Frontend (`frontend/.env`, required only for split production deployments)
 
 ```env
 VITE_API_URL="https://your-backend-host.onrender.com"
 VITE_SOCKET_URL="https://your-backend-host.onrender.com"
 ```
+
+- Leave unset in local dev to use the Vite `/api` proxy automatically.
 
 ## Local Development
 
