@@ -71,7 +71,3 @@ pnpm --filter backend db:migrate -- --name describe_your_change
 
 - **Frontend (Vercel):** Import the repository in Vercel, set the **Root Directory** to `frontend`, and configure `VITE_API_URL` and `VITE_SOCKET_URL` pointing to your hosted backend. `frontend/vercel.json` handles SPA rewrites and security headers.
 - **Backend (Render / Railway / Fly.io):** Deploy using `backend/Dockerfile` with `NODE_ENV=production`, `DATABASE_URL`, `JWT_SECRET`, and `CLIENT_URL` set to your Vercel frontend origin.
-
-## Documentation
-
-- [Zustand State Management Guide](./docs/zustand-state-management.md)
