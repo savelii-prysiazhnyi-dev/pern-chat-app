@@ -2,6 +2,8 @@
 
 A full-stack real-time messaging application built with **PostgreSQL**, **Prisma 7** (`@prisma/adapter-pg` + versioned SQL migrations), **Express 5**, **React 19**, **Vite 8**, **Tailwind CSS v4**, **TypeScript**, **Zustand 5**, and **Socket.IO**.
 
+https://github.com/user-attachments/assets/59882768-92ce-405d-8514-63adb2c6ec71
+
 ## Features
 
 - **JWT Cookie Authentication:** Secure `httpOnly` cookie sessions with `bcryptjs` password hashing and protected API routes.
